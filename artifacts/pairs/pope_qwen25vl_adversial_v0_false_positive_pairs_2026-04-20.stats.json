@@ -1,0 +1,9 @@
+{
+  "total_samples": 9000,
+  "label_no_pred_yes": 4042,
+  "label_no_pred_no": 458,
+  "label_yes_pred_yes": 4473,
+  "label_yes_pred_no": 27,
+  "num_pairs": 4042,
+  "created_at": "2026-04-20T16:22:50.413071+00:00"
+}

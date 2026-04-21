@@ -1,0 +1,7 @@
+model_name: Qwen/Qwen2.5-VL-7B-Instruct
+trust_remote_code: true
+tensor_parallel_size: 1
+gpu_memory_utilization: 0.95
+max_model_len: 24576
+processor:
+  padding_side: left

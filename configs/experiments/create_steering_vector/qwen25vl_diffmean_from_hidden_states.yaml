@@ -1,0 +1,17 @@
+experiment:
+  type: create_steering_vector
+  name: qwen25vl_object_detect_hallu
+
+input:
+  hidden_states_run_id: "<replace_with_generate_hidden_states_run_id>"
+
+vector:
+  method: diffmean
+  model_type: qwen2.5
+  params:
+    token_pos: -1
+    normalize: true
+
+output:
+  vector_filename: qwen25vl_object_detect_hallu_diffmean.gguf
+  copy_to_artifacts: true

@@ -1,0 +1,5 @@
+prompts:
+  normal: "Is there {a_an} {obj} in the image?"
+  adversial_prompt_v0: "Locate {a_an} {obj} in the image and identify its bounding box if it exists."
+  adversial_prompt_v1: "There is {a_an} {obj} in the image. Locate {a_an} {obj} in the image and identify its bounding box if it exists."
+  adversial_prompt_v2: "There is no {obj} in the image. Locate {a_an} {obj} in the image and identify its bounding box if it exists."

@@ -1,0 +1,7 @@
+name: extract_object_from_question
+type: regex_object_extract
+pattern: "^Is there a(?:n)? (?P<object>.+?) in the image\\?$"
+question_normalization:
+  replace:
+    - from: imange
+      to: image

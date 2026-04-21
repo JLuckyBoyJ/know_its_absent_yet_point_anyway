@@ -1,0 +1,18 @@
+experiment:
+  type: generate_hidden_states
+  name: pope_qwen25vl_hidden_states
+  batch_size: 8
+
+refs:
+  model: models/qwen2_5_vl_7b_instruct.yaml
+
+pairs:
+  path: artifacts/pairs/pope_qwen25vl_inferred_pairs_sample.json
+  positive_key: positive
+  negative_key: negative
+
+capture:
+  max_tokens: 1
+  split_by_samples: true
+  generation_kwargs:
+    temperature: 0.0

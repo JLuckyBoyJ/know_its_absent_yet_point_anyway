@@ -1,0 +1,8 @@
+[project]
+name = "vlm-object-detection-hallu"
+version = "0.1.0"
+description = "Experiment framework for VLM object-detection hallucination and steering."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}

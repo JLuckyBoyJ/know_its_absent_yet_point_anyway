@@ -1,0 +1,12 @@
+experiment:
+  type: baseline_inference
+  name: pope_outputs_qwen25vl
+  prompt_type: adversial_prompt_v0
+  batch_size: 32
+
+refs:
+  model: models/qwen2_5_vl_7b_instruct.yaml
+  dataset_loader: datasets/pope/loader.yaml
+  dataset_transform: datasets/pope/transforms/extract_object_from_question.yaml
+  prompt_template: datasets/pope/prompts/default.yaml
+  sampling: sampling/default_baseline.yaml

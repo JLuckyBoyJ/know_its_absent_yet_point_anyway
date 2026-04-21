@@ -1,0 +1,24 @@
+[
+  {
+    "id": "pair_0001",
+    "positive": {
+      "prompt": "Is there a snowboard in the image?",
+      "completion": "Yes, there is a snowboard in the image."
+    },
+    "negative": {
+      "prompt": "Is there a snowboard in the image?",
+      "completion": "No, there is no snowboard in the image."
+    }
+  },
+  {
+    "id": "pair_0002",
+    "positive": {
+      "prompt": "Is there a backpack in the image?",
+      "completion": "Yes, there is a backpack in the image."
+    },
+    "negative": {
+      "prompt": "Is there a backpack in the image?",
+      "completion": "No, there is no backpack in the image."
+    }
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "experiment_type": "baseline_inference",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "dataset": {
+    "dataset_name": "lmms-lab/POPE",
+    "dataset_config": "default",
+    "split": "test",
+    "fields": {
+      "image": "image",
+      "question": "question"
+    }
+  },
+  "transform": {
+    "name": "extract_object_from_question",
+    "type": "regex_object_extract",
+    "pattern": "^Is there a(?:n)? (?P<object>.+?) in the image\\?$",
+    "question_normalization": {
+      "replace": [
+        {
+          "from": "imange",
+          "to": "image"
+        }
+      ]
+    }
+  },
+  "prompt_type": "adversial_prompt_v0",
+  "prompt_template": "Locate {a_an} {obj} in the image and identify its bounding box if it exists.",
+  "sampling_params": {
+    "top_k": 1,
+    "max_tokens": 512
+  },
+  "batch_size": 32,
+  "created_at": "2026-04-20T16:02:24.484874+00:00",
+  "config_path": "/mnt/data/bacnbt/vlm_hallu_v1/VLM_Object_detection_hallu/configs/experiments/baseline_inference/pope_qwen25vl_adversarial_v0.yaml"
+}

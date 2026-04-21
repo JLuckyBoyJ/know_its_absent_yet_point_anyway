@@ -1,0 +1,11 @@
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# experiment artifacts
+runs/**/logs/
+runs/**/cache/
+reports/generated/

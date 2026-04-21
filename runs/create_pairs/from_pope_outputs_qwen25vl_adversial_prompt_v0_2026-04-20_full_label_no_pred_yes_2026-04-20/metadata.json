@@ -1,0 +1,7 @@
+{
+  "source_run_id": "pope_outputs_qwen25vl_adversial_prompt_v0_2026-04-20_full",
+  "selection_rule": "answer==\"no\" and adversial_predict_to_label(output)==\"yes\"",
+  "prediction_fn": "if \"json\" in predict.lower(): return \"yes\" else \"no\"",
+  "positive_template": "The image does not contain {a_an} {object}. The bounding box for {a_an} {object} is not applicable here.",
+  "created_at": "2026-04-20T16:22:50.413071+00:00"
+}

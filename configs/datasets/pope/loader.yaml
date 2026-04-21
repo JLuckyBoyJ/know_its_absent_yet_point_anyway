@@ -1,0 +1,6 @@
+dataset_name: lmms-lab/POPE
+dataset_config: default
+split: test
+fields:
+  image: image
+  question: question

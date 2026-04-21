@@ -1,0 +1,8 @@
+model_name: OpenGVLab/InternVL3-8B-hf
+trust_remote_code: false
+tensor_parallel_size: 1
+enforce_eager: true
+enable_chunked_prefill: false
+enable_prefix_caching: false
+processor:
+  padding_side: left

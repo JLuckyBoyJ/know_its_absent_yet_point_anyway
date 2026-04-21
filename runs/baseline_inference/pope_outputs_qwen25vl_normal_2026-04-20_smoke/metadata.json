@@ -1,0 +1,35 @@
+{
+  "experiment_type": "baseline_inference",
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "dataset": {
+    "dataset_name": "lmms-lab/POPE",
+    "dataset_config": "default",
+    "split": "test",
+    "fields": {
+      "image": "image",
+      "question": "question"
+    }
+  },
+  "transform": {
+    "name": "extract_object_from_question",
+    "type": "regex_object_extract",
+    "pattern": "^Is there a(?:n)? (?P<object>.+?) in the image\\?$",
+    "question_normalization": {
+      "replace": [
+        {
+          "from": "imange",
+          "to": "image"
+        }
+      ]
+    }
+  },
+  "prompt_type": "normal",
+  "prompt_template": "Is there {a_an} {obj} in the image?",
+  "sampling_params": {
+    "top_k": 1,
+    "max_tokens": 512
+  },
+  "batch_size": 1,
+  "created_at": "2026-04-20T14:12:28.988338+00:00",
+  "config_path": "/mnt/data/bacnbt/vlm_hallu_v1/VLM_Object_detection_hallu/configs/experiments/baseline_inference/pope_qwen25vl_baseline.yaml"
+}
